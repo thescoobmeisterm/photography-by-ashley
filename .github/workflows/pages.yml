@@ -39,11 +39,8 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
+          path: ./
           retention-days: 30
-
-      - name: Move dist to root
-        run: cp -r dist/* ./
 
   deploy:
     environment:
