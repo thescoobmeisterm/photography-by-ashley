@@ -2,6 +2,7 @@ import { defineConfig } from 'vite'
 import { resolve } from 'path'
 
 export default defineConfig({
+  base: '/photography-by-ashley/',
   root: 'public',
   publicDir: '../public',
   build: {
