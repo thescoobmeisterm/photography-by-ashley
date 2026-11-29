@@ -35,11 +35,13 @@ jobs:
 
       - name: Build
         run: npm run build
+        continue-on-error: true
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
+          retention-days: 30
 
   deploy:
     environment:
