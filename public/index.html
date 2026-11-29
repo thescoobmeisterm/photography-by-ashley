@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Photography by Ashley Davis - Wedding and Portrait Photography">
+  <title>Photography by Ashley Davis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="./" class="logo" aria-label="Photography by Ashley Davis - Home">
+        <span class="logo-mark">AD</span>
+        <span class="logo-text">Photography by Ashley Davis</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="./">Galleries</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title" class="hero-title">Timeless Moments, Beautifully Captured</h1>
+        <p class="hero-subtitle">Wedding & Portrait Photography by Ashley Davis</p>
+        <div class="hero-cta">
+          <a href="#galleries" class="btn btn-primary">View Galleries</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="galleries" class="galleries" aria-labelledby="galleries-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="galleries-title" class="section-title">Collections</h2>
+          <p class="section-subtitle">Explore featured galleries</p>
+        </header>
+
+        <div class="gallery-grid" role="list">
+          <article class="gallery-card" role="listitem">
+            <a href="./powell-wedding.html" class="gallery-link" aria-label="View Powell Wedding gallery">
+              <div class="gallery-cover" style="background-image: url('./images/powell-wedding-cover.jpg')">
+                <div class="gallery-overlay">
+                  <span class="gallery-view">View Gallery</span>
+                </div>
+              </div>
+              <div class="gallery-info">
+                <h3 class="gallery-title">Powell Wedding</h3>
+                <p class="gallery-meta">Wedding • 2024</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="gallery-card" role="listitem">
+            <a href="./portraits.html" class="gallery-link" aria-label="View Portraits gallery">
+              <div class="gallery-cover" style="background-image: url('./images/portraits-cover.jpg')">
+                <div class="gallery-overlay">
+                  <span class="gallery-view">View Gallery</span>
+                </div>
+              </div>
+              <div class="gallery-info">
+                <h3 class="gallery-title">Portraits</h3>
+                <p class="gallery-meta">Portrait Session • 2024</p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-content">
+          <h2 id="about-title" class="section-title">About Ashley</h2>
+          <div class="about-text">
+            <p>Hi, I'm Ashley — a wedding and portrait photographer based in [Location]. I believe the best photos come from genuine moments, real laughter, and the quiet connections between people.</p>
+            <p>My approach is documentary-style with an artistic eye. I capture the day as it unfolds, stepping in only when needed to guide light and composition. The result? Photos that feel like you — timeless, authentic, and full of feeling.</p>
+            <p>When I'm not behind the camera, you'll find me [personal detail].</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title" class="section-title">Let's Work Together</h2>
+        <p class="section-subtitle">Currently booking 2025 weddings and portrait sessions</p>
+        <div class="contact-links">
+          <a href="mailto:ashley@photographybyashleydavis.com" class="btn btn-primary">Inquire Now</a>
+          <a href="https://instagram.com/photographybyashleydavis" class="btn btn-secondary" target="_blank" rel="noopener">Follow on Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p class="copyright">&copy; 2025 Photography by Ashley Davis. All rights reserved.</p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+              <ul>
+                <li><a href="#galleries">Galleries</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </nav>
+    </div>
+  </footer>
+
+  <script type="module" src="./scripts/main.js"></script>
+</body>
+</html>
