@@ -39,8 +39,13 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./
+          path: ./dist
           retention-days: 30
+
+      - name: Deploy to Pages
+        uses: actions/deploy-pages@v4
+        with:
+          artifact-name: pages
 
   deploy:
     environment:
