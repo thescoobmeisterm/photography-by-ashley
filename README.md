@@ -154,4 +154,4 @@ MIT - Feel free to use for your own photography business!
 ## Credits
 
 - Fonts: [Playfair Display](https://fonts.google.com/specimen/Playfair+Display) & [Inter](https://fonts.google.com/specimen/Inter) via Google Fonts
-- Placeholder images: [Lorem Picsum](https://picsum.photos/)
+- Placeholder images: [Lorem Picsum](https://picsum.photos/)Updated
